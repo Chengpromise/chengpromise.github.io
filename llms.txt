@@ -1,0 +1,35 @@
+# Nuo Cheng
+
+> Nuo Cheng is a postdoctoral researcher in the Creixell Lab at the Cancer Research UK Cambridge Institute, University of Cambridge. He studies how target recognition by kinases and transcription factors shapes blood cell fate in leukaemia.
+
+- [Academic profile](https://chengpromise.github.io/)
+- [ORCID](https://orcid.org/0000-0002-2614-8682)
+- [Biochemical assay development and quantitative validation of protein binding](https://chengpromise.github.io/research.html#biophysics)
+- [Education, positions and experimental skills](https://chengpromise.github.io/bio.html)
+- [Contact](https://chengpromise.github.io/contact.html)
+
+## Research
+
+- [Engineering SH2 domains to distinguish twin phosphotyrosines (pYpY)](https://chengpromise.github.io/research.html#engineering)
+- [Kinase substrate recognition, BCR-ABL and chronic myeloid leukaemia](https://chengpromise.github.io/research.html#signalling)
+- [Evolution of tyrosine kinase activity](https://chengpromise.github.io/research.html#evolution)
+- [Reprogramming signalling and restoring differentiation](https://chengpromise.github.io/research.html#direction)
+- [Fusion transcription factors and B-cell development](https://chengpromise.github.io/bio.html#shanghai)
+
+## Publications
+
+- [Papers, preprints and manuscripts in preparation](https://chengpromise.github.io/publications.html)
+- [BibTeX citations for published articles and preprints](https://chengpromise.github.io/publications.bib)
+- [Structural identification of major molecular determinants for phosphotyrosine recognition in tyrosine kinases reveals tumour promoting and suppressive functions](https://doi.org/10.1101/2025.06.10.658871) (bioRxiv preprint, 2025)
+- [Supramolecular regulation of the enzymatic dephosphorylation of twin phosphotyrosine peptides](https://doi.org/10.1021/jacs.6c21499) (Journal of the American Chemical Society, 2026)
+- [Next-generation CAR-NK cell therapy for leukemia: engineering strategies, immune microenvironment barriers and clinical translation](https://doi.org/10.3390/ijms272210496) (International Journal of Molecular Sciences, 2026)
+- [Combinatorial deep mutational scanning uncovers protein superbinders and molecular determinants of epistasis](https://doi.org/10.1016/j.molcel.2026.08.017) (Molecular Cell, 2026)
+- [Hematopoietic aging and leukemia: mechanistic and therapeutic insights](https://doi.org/10.3390/ijms27094043) (International Journal of Molecular Sciences, 2026)
+- [AGAP1 and noncanonical GDP binding regulate triple-negative breast cancer development](https://doi.org/10.1007/s00018-026-06196-z) (Cellular and Molecular Life Sciences, 2026)
+- [Pervanadate-induced oxidation relieves autoinhibition of the protein tyrosine kinase SRC](https://doi.org/10.1126/scisignal.ady9437) (Science Signaling, 2026)
+- [Functional, structural, and molecular characterizations of the leukemogenic driver MEF2D-HNRNPUL1 fusion](https://doi.org/10.1182/blood.2022016241) (Blood, 2022)
+- [DNA crosslinking and recombination-activating genes 1/2 (RAG1/2) are required for oncogenic splicing in acute lymphoblastic leukemia](https://doi.org/10.1002/cac2.12234) (Cancer Communications, 2021)
+- [Crystal structure of the GTP-binding protein-like domain of AGAP1](https://doi.org/10.1107/S2053230X21003150) (Acta Crystallographica Section F, 2021)
+- [Purification, crystallization, and X-ray diffraction analysis of myocyte enhancer factor 2D and DNA complex](https://doi.org/10.1016/j.pep.2020.105788) (Protein Expression and Purification, 2021)
+- [B1 oligomerization regulates PML nuclear body biogenesis and leukemogenesis](https://doi.org/10.1038/s41467-019-11746-0) (Nature Communications, 2019)
+- [DUX4HD2-DNAERG structure reveals new insight into DUX4-Responsive-Element](https://doi.org/10.1038/s41375-018-0273-z) (Leukemia, 2019)
