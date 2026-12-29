@@ -50,13 +50,13 @@
 <main id="main" class="wrap page">
 <div class="topic">
   <h1 style="text-wrap:balance">Engineering Protein Recognition to Decode and Reprogramme Oncogenic Signalling</h1>
-  <p>Tyrosine phosphorylation links extracellular cues to the transcriptional programmes that govern blood cell development. In leukaemia, mutations and gene fusions can change which substrates kinases phosphorylate and which genes transcription factors regulate. The fusion kinase BCR-ABL drives chronic myeloid leukaemia, yet some of its signals appear to restrain disease progression. We study twin phosphotyrosines (pYpY), a signal formed when two adjacent tyrosines are phosphorylated, to understand how these opposing effects arise and which interactions we could target while preserving normal haematopoiesis.</p>
+  <p>Tyrosine phosphorylation links extracellular cues to the transcriptional programmes that govern blood cell development. In leukaemia, mutations and gene fusions can alter which substrates kinases phosphorylate and which genes transcription factors regulate. The BCR-ABL fusion kinase is a well-established driver of chronic myeloid leukaemia. Yet our studies in mice suggest that some BCR-ABL signals involving twin phosphotyrosines (pYpY) restrain disease progression. Imatinib inhibits the kinase itself, so it cannot distinguish between these opposing signals.</p>
 
   <h2 id="signalling">1. Decoding oncogenic signalling</h2>
-  <p>A pair of adjacent tyrosines has four phosphorylation states, of which pYpY is just one. During my PhD, I discovered how these states form <strong>a compact regulatory code</strong> that influences which kinase acts next, which proteins bind and how long the signal persists.</p>
+  <p>Two adjacent tyrosines have four phosphorylation states (YY, pYY, YpY and pYpY), where pY denotes phosphotyrosine. During my PhD, I discovered how these states form <strong>a compact regulatory code</strong> that influences which kinase acts next, which proteins bind and how long the signal persists.</p>
 
   <h3>How does one phosphorylation event influence the next?</h3>
-  <p id="writers">High-throughput screens with positional scanning peptide libraries revealed opposite preferences. Kinases such as ABL favour a priming phosphate immediately before the target tyrosine, whereas kinases such as SRC favour one immediately after it. The <a href="publications.html#nsmb">kinase domain</a> acts as both reader and writer, recognising one phosphate to direct phosphorylation of the neighbouring tyrosine.</p>
+  <p id="writers">High-throughput screens with positional scanning peptide libraries revealed opposite preferences. Kinases such as ABL favour a priming phosphate immediately before the target tyrosine, whereas kinases such as SRC favour one immediately after it. The <a href="publications.html#nsmb">kinase domain</a> acts as both reader and writer, recognising a phosphate on one tyrosine to direct phosphorylation of the other.</p>
   <p>Crystallography and structural modelling revealed two distinct phosphate-binding sites that explain these opposing preferences. The residues that support phosphate recognition are widespread among human tyrosine kinases. In ABL, we engineered the site that recognises the preceding phosphotyrosine, selectively reducing phosphorylation of primed substrates while preserving activity towards canonical substrates.</p>
   <p>Across diverse tumour types, we found somatic mutations at the equivalent position in multiple tyrosine kinases. In ABL and ALK, we showed that these mutations impair recognition of the priming phosphate.</p>
 
@@ -73,17 +73,17 @@
 
   <h2 id="engineering" class="clear">2. Engineering protein recognition</h2>
   <p id="readers">To identify these substrates, we needed to detect both phosphates on the same molecule. With Roger Williams and colleagues, we discovered a <a href="publications.html#reader">natural reader</a> that distinguishes pYpY from either singly phosphorylated state.</p>
-  <p id="biophysics">To improve affinity while preserving selectivity, we developed a high-throughput bacterial display platform for deep mutational scanning of combinatorial SH2 libraries. After medium-throughput biochemical screening, we quantify affinity and selectivity in low-throughput binding assays.</p>
+  <p id="biophysics">To improve affinity while preserving selectivity, we developed a high-throughput bacterial display platform for deep mutational scanning of combinatorial SH2 libraries. After medium-throughput biochemical screening, we use low-throughput binding assays and orthogonal biophysical measurements to quantify affinity and selectivity across all four phosphorylation states.</p>
   <figure class="study-figure study-library">
     <a href="img/research/library.png" data-caption="Adapted from our study of twin phosphotyrosine readers, Fig. 4B. Manuscript in preparation." aria-label="Enlarge image. Five steps from combinatorial library design to biochemical validation of SH2 variants">
       <img src="img/research/library.png" width="2060" height="864" alt="Five steps from combinatorial library design to biochemical validation of SH2 variants" loading="lazy">
     </a>
     <figcaption>AlphaFold 3 and Boltz-2 help us prioritise SH2 variants for biochemical testing.</figcaption>
   </figure>
-  <p id="proteomics">Our screens yielded pYpY-selective SH2 superbinders with potential as commercial research reagents. With Erwin M. Schoof, we use these readers in low-input phosphoproteomics to identify proteins that carry pYpY during blood cell differentiation.</p>
+  <p id="proteomics">We use X-ray crystallography to identify the contacts that give our SH2 superbinders their high affinity for pYpY. These readers have potential as commercial research reagents. With Erwin M. Schoof, we use them in low-input phosphoproteomics to identify proteins that carry pYpY during blood cell differentiation.</p>
 
   <h2 id="direction">3. Reprogramming oncogenic signalling</h2>
-  <p>Gene fusions and mutations can change which partners a protein recognises and which pathways it activates. We engineer proteins to trace these interactions and test whether we can selectively disrupt signalling by fusion or mutant proteins while preserving the function of their wild-type counterparts.</p>
+  <p>Imatinib inhibits both BCR-ABL and wild-type ABL1. By targeting specific molecular interactions, we aim to interrupt pathways driven by fusion or mutant proteins while preserving the function of their wild-type counterparts.</p>
   <figure class="study-figure study-network">
     <a href="img/research/bcr-abl.png" data-caption="BCR-ABL signalling pathways. Nuo Cheng, PhD thesis, Chapter 4." aria-label="Enlarge image. BCR-ABL and signalling pathways that regulate cell proliferation and survival">
       <img src="img/research/bcr-abl.png" width="2050" height="1112" alt="BCR-ABL and signalling pathways that regulate cell proliferation and survival" loading="lazy">
@@ -91,12 +91,11 @@
     <figcaption>BCR-ABL signalling pathways that regulate proliferation and survival.</figcaption>
   </figure>
 
-  <p id="evolution">A kinase can retain its catalytic activity while changing which substrates it recognises. With Luis Bermudez-Guzman, Brian Metzger and Pau Creixell, we reconstructed <a href="publications.html#tk">ancestral kinases</a> to trace how the ability to phosphorylate tyrosine arose. We ask whether cancer-associated mutations affect the same residues that shaped substrate specificity during evolution.</p>
+  <p id="evolution">A kinase can retain its catalytic activity as its substrate preferences change. With Luis Bermudez-Guzman, Brian Metzger and Pau Creixell, we reconstructed <a href="publications.html#tk">ancestral kinases</a> to trace how the ability to phosphorylate tyrosine arose. We ask whether cancer-associated mutations affect the residues that shaped substrate specificity during evolution.</p>
 
-  <p id="erasers">After phosphorylation, proteins that bind the modified site can influence how long the signal lasts. In our <a href="publications.html#jacs"><i>JACS</i> study</a> with Jordi Solà, Ignacio Alfonso and colleagues at IQAC-CSIC, we showed that a synthetic molecular cage shielded a JAK2 activation loop peptide from phosphatases in vitro.</p>
-  <p>Imatinib inhibits both BCR-ABL and wild-type ABL1. Could an engineered pYpY reader instead displace a specific binding partner downstream of BCR-ABL and restore myeloid differentiation while preserving protective signals?</p>
-
-  <p id="dux4">Our earlier studies of <a href="publications.html#cac">DUX4/IGH</a> and <a href="publications.html#blood">MEF2D-HNRNPUL1</a> combined structural analysis with ChIP-seq and RNA-seq to link DNA recognition to gene regulation in B-cell acute lymphoblastic leukaemia (B-ALL). Altering how these fusion proteins assembled relieved the block in B-cell differentiation. For DUX4/IGH, DNA binding remained largely intact. In mice, disrupting <a href="publications.html#natcommun">PML-RARα</a> oligomerisation prevented acute promyelocytic leukaemia.</p>
+  <p id="dux4">In earlier work on the fusion transcription factors <a href="publications.html#cac">DUX4/IGH</a> and <a href="publications.html#blood">MEF2D-HNRNPUL1</a>, we combined structural analysis with ChIP-seq and RNA-seq. Altering how these proteins assembled relieved the block in B-cell differentiation in models of B-cell acute lymphoblastic leukaemia (B-ALL). For DUX4/IGH, DNA binding remained largely intact. In mice, disrupting <a href="publications.html#natcommun">PML-RARα</a> oligomerisation prevented acute promyelocytic leukaemia.</p>
+  <p id="erasers">Selective binding can also protect a signal from removal. In our <a href="publications.html#jacs"><i>JACS</i> study</a> with Jordi Solà, Ignacio Alfonso and colleagues at IQAC-CSIC, we showed that a synthetic molecular cage shielded a JAK2 activation loop peptide from phosphatases in vitro.</p>
+  <p>Could an engineered pYpY reader protect the interaction between a specific BCR-ABL substrate and its binding partner, restoring myeloid differentiation without disrupting normal haematopoiesis?</p>
 
   <span id="methods"></span><span id="agap1"></span>
 </div>
