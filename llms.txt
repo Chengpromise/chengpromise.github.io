@@ -5,7 +5,7 @@
 - [Academic profile](https://chengpromise.github.io/)
 - [ORCID](https://orcid.org/0000-0002-2614-8682)
 - [Google Scholar](https://scholar.google.com/citations?user=jOSiaAoAAAAJ)
-- [Biochemical assay development and quantitative validation of protein binding](https://chengpromise.github.io/research.html#biophysics)
+- [Screening SH2 variants and measuring affinity and selectivity](https://chengpromise.github.io/research.html#biophysics)
 - [Education, positions and experimental skills](https://chengpromise.github.io/bio.html)
 
 ## Research
@@ -13,7 +13,7 @@
 - [Engineering SH2 domains to distinguish twin phosphotyrosines (pYpY)](https://chengpromise.github.io/research.html#engineering)
 - [Kinase substrate recognition, BCR-ABL and chronic myeloid leukaemia](https://chengpromise.github.io/research.html#signalling)
 - [Evolution of tyrosine kinase activity](https://chengpromise.github.io/research.html#evolution)
-- [Redirecting oncogenic signalling and restoring differentiation](https://chengpromise.github.io/research.html#direction)
+- [Selective intervention in BCR-ABL signalling and its implications for differentiation](https://chengpromise.github.io/research.html#direction)
 - [Fusion transcription factors and B-cell development](https://chengpromise.github.io/research.html#dux4)
 
 ## Publications
