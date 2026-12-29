@@ -181,3 +181,71 @@ address{font-style:normal}
   .tabs,.icons,.skip{display:none}
   a{color:var(--text)}
 }
+
+/* Research topics and article figures */
+.study-figure{margin:22px auto;max-width:800px;text-align:center}
+.study-figure a{display:block;cursor:zoom-in}
+.study-figure a:hover img,.study-figure a:focus-visible img{outline:1px solid #c7d9ef;outline-offset:4px}
+.study-figure img{margin:auto}
+.study-figure figcaption{margin:10px auto 0;font-size:.92rem;line-height:1.44;max-width:70ch;color:var(--muted)}
+.study-pair{width:36%;max-width:296px;float:right;margin:8px 0 14px 29px}
+.study-network{max-width:725px}
+.topic .clear{clear:both}
+.topic .study-pair+p{margin-top:12px}
+@media(max-width:670px){
+  .study-pair{float:none;width:min(95%,296px);margin:22px auto}
+}
+
+/* Career timeline */
+.career{max-width:100%;margin:16px 0 22px;position:relative;scroll-margin-top:18px}
+.career-targets span{position:absolute;top:0;left:0;scroll-margin-top:18px}
+.career-chart:not([hidden]){display:grid;grid-template-columns:39px 85px minmax(0,1fr);border-block:1px solid var(--rule)}
+.career-tools{display:flex;flex-direction:column;background:#f5f7f9;border-right:1px solid #d7dfe7}
+.career button{color:inherit;cursor:pointer;font:inherit;background:none;border:0}
+.career-tools button{height:39px;color:#3d566c;display:grid;place-items:center;border-bottom:1px solid #dfe4e9}
+.career-tools button:focus-visible{outline-offset:-3px}
+.career-tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.career-tools button:disabled{color:#abb6c2;cursor:default}
+.career-tools button:not(:disabled):hover{background:#e3edf7;color:var(--link)}
+.lane-keys{font-size:13px;line-height:1.1;color:#505d69;font-weight:500;background:#f8fafc;border-right:1px solid #d7dfe7}
+.lane-keys span{padding-left:10px;display:flex;align-items:center;height:52px;border-bottom:1px solid #e1e6ec}
+.years-scroll{overflow:auto;scrollbar-width:thin;scrollbar-color:#becbd8 transparent;overscroll-behavior-x:contain}
+.years-scroll:focus-visible{outline-offset:-2px}
+.years-track{height:190px;position:relative;min-width:940px;width:100%;background:repeating-linear-gradient(to bottom,#fff 0 51px,#e1e6ec 51px 52px)}
+.axis{position:absolute;inset:0;pointer-events:none}
+.axis span{position:absolute;top:0;height:100%;padding:162px 0 0 6px;border-left:1px solid #edf0f4;color:#617080;font-size:13px;font-variant-numeric:tabular-nums}
+.axis span:after{content:"";position:absolute;left:-1px;top:151px;height:10px;width:1px;background:#b5c0cc}
+.milestone{--pin:#5a8abb;position:absolute;top:7px;left:var(--when);height:39px;width:var(--length);padding:0;border:0;text-align:left}
+.career .milestone{background:transparent;font-size:13px}
+.milestone.lane-1{top:59px;--pin:#1c679d}
+.milestone.lane-2{top:111px;--pin:#238379}
+.milestone span{display:block;position:absolute;top:0;left:0;white-space:nowrap;padding:4px 7px;border:1px solid #d2dce5;border-radius:4px;color:#405363;background:#f1f4f7;line-height:18px}
+.milestone.align-end span{left:auto;right:0}
+.milestone:after{content:"";position:absolute;bottom:1px;height:3px;background:var(--pin);border-radius:2px;left:0;right:2px}
+.milestone:before{content:"";position:absolute;left:-2px;bottom:-1px;width:7px;height:7px;border-radius:50%;background:var(--pin)}
+.milestone:is(:hover,:focus-visible) span{background:#edf5ff;border-color:#5484b7}
+.milestone[aria-pressed="true"] span{background:#1f66a7;color:#fff;border-color:#1f66a7;font-weight:500}
+.milestone:focus-visible{outline:none}
+.milestone:focus-visible span{outline:2px solid var(--link);outline-offset:2px}
+.career-readout{margin:10px 0 0;padding:0;list-style:none}
+.career-readout li{font-size:.96rem;line-height:1.42;margin-top:10px}
+.career-readout strong{font-weight:500}
+.career-readout span{font-size:.9rem;color:var(--muted);white-space:nowrap;margin-left:.5em}
+.career-readout div{color:#495560;margin-top:3px}
+.career.interactive .career-readout{min-height:68px}
+.page .career+h2{margin-top:18px}
+@media(min-width:1060px){
+  .years-track{min-width:100%}
+}
+@media(max-width:670px){
+  .career{margin-top:20px}
+  .career-chart:not([hidden]){grid-template-columns:35px 63px minmax(0,1fr)}
+  .lane-keys{font-size:12px}
+  .lane-keys span{padding-left:4px}
+  .career-readout span{margin:2px 0;display:block}
+  .career.interactive .career-readout{min-height:109px}
+}
+@media print{
+  .career-chart:not([hidden]),.career-tools:not([hidden]){display:none}
+  .career-readout li[hidden]{display:list-item}
+}

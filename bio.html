@@ -23,8 +23,8 @@
 <meta property="og:image:alt" content="Nuo Cheng, University of Cambridge. Leukaemia and protein engineering.">
 <meta name="twitter:image:alt" content="Nuo Cheng, University of Cambridge. Leukaemia and protein engineering.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="icon" href="favicon.png?v=py2" type="image/png" sizes="64x64">
+<link rel="icon" href="favicon.svg?v=py2" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -49,27 +49,105 @@
   </div>
 </header>
 <main id="main" class="wrap page">
-<h1>Bio</h1>
-<div class="prose">
-  <p id="profile">I am a postdoctoral researcher in the Creixell Lab at the Cancer Research UK Cambridge Institute, University of Cambridge. I lead a <a href="research.html#engineering">protein engineering project</a> to trace twin phosphotyrosine signals and determine how they influence blood cell fate. My work connects <a href="#methods">biochemical assay development</a> and quantitative biophysics with cellular assays in primary blood progenitors and collaborative studies in mouse models of leukaemia.</p>
-  <p>I studied biotechnology at Northwest A&amp;F University, where I investigated physiological and biochemical responses associated with drought tolerance in wheat. I also began working in bioinformatics, writing R code to analyse data and exploring deep learning with Basset in Python.</p>
-  <p id="shanghai">My interest in leukaemia began during my MSc in Biology at Shanghai Jiao Tong University. I joined Guoyu Meng's group at the Shanghai Institute of Hematology and stayed on as a research assistant. With Zhu Chen, Sai-Juan Chen and colleagues, we investigated how <a href="publications.html#blood">fusion transcription factors disrupt B-cell development</a>.</p>
-  <p>In our <a href="publications.html#cac">work on DUX4/IGH</a>, we asked whether the way a transcription factor brings DNA sites together could influence cell fate independently of its affinity for DNA. We measured DNA binding by biolayer interferometry and characterised the resulting complexes in solution by small-angle X-ray scattering and analytical ultracentrifugation. Altering how DUX4/IGH bridged DNA sites largely preserved DNA binding, yet changed RNA splicing and allowed blood progenitors to resume B-cell differentiation.</p>
-  <p id="cambridge">The possibility of separating a protein's oncogenic effects from its other functions shaped my PhD with <a href="https://www.creixell-lab.com/">Pau Creixell</a> at the University of Cambridge. We asked whether an oncogenic kinase could exert opposing effects on leukaemia through its choice of substrates.</p>
-  <p>We combined high-throughput biochemistry with <a href="#binding-measurements">quantitative biophysics</a> to determine how kinases select their substrates. Using positional scanning peptide libraries, we found that some kinases recognise a phosphate on one tyrosine and use it to direct phosphorylation of its neighbour. By identifying and engineering the structural determinants of this recognition in ABL, we could selectively impair phosphorylation of primed substrates while preserving activity towards canonical substrates.</p>
-  <p>To understand the consequences for cell fate, we worked with Alexis R. Barr to follow the cell-cycle regulator p27 in individual cells. We found that both adjacent tyrosines in p27 influence whether cells re-enter the cell cycle or remain quiescent.</p>
-  <p>With Michael Yaffe, Michael Hemann, Brian Huntly and colleagues, we investigated how <a href="publications.html#nsmb">substrate recognition by BCR-ABL</a> shapes differentiation in primary blood progenitors and disease progression in mice. Disrupting recognition of the pre-existing phosphate accelerated leukaemia, suggesting that the kinase that drives the disease also activates pathways that restrain it.</p>
-  <p id="thesis">My thesis, <cite>Disentangling Pro- and Anti-oncogenic Signaling Programs Downstream of Twin Tyrosine Kinases</cite>, was shortlisted for the Institute's Best PhD Prize.</p>
-  <p id="collaborations">To trace these opposing signals to individual substrates, we <a href="publications.html#reader">engineer readers of twin phosphotyrosines</a> with Roger Williams and colleagues. We use peptide display to map the sequences a reader recognises and protein domain display to determine how changes in the reader alter its specificity.</p>
-  <p>I developed a <a href="research.html#biophysics">screening cascade</a> to distinguish tighter binding from increased protein expression. I use high-throughput screening data and structural predictions from AlphaFold 3 and Boltz-2 to prioritise variants for independent measurements of affinity and selectivity.</p>
-  <p>In our <a href="publications.html#molcell"><i>Molecular Cell</i> study of epistasis</a>, I calibrated binding assays to validate results from combinatorial deep mutational scanning. We now design SH2 superbinders by identifying substitutions that reinforce one another while preserving selectivity for the paired signal. With Erwin M. Schoof, we are exploring how these readers can help us trace phosphorylation in rare blood cell populations using low-input phosphoproteomics.</p>
-  <p>Our interest in substrate specificity also extends to the <a href="publications.html#tk">evolution of kinase function</a>. By reconstructing ancestral kinases, we investigate how the ability to phosphorylate tyrosine first arose.</p>
-  <p>My longer-term goal is to use this understanding of molecular recognition to <a href="research.html#direction">redirect the signals that sustain leukaemia</a> while preserving normal haematopoiesis.</p>
-  <p><a href="Nuo-Cheng-CV.pdf">Academic CV</a> (PDF) &middot; <a href="#methods">Experimental and computational skills</a></p>
-</div>
+<h1 id="profile">Bio</h1>
+
+<section class="career" id="timeline" aria-label="Academic timeline">
+  <div class="career-targets" aria-hidden="true"><span id="cambridge"></span><span id="undergraduate"></span><span id="shanghai"></span><span id="teaching"></span><span id="assistant"></span><span id="thesis"></span><span id="helsinki"></span><span id="collaborations"></span><span id="dtu"></span></div>
+  <div class="career-chart" hidden>
+    <div class="career-tools" role="group" aria-label="Timeline controls">
+      <button type="button" aria-label="Zoom in" title="Zoom in" data-zoom="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L21 21 M7 10H13 M10 7V13"/></svg></button>
+      <button type="button" aria-label="Zoom out" title="Zoom out" data-zoom="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L21 21 M7 10H13"/></svg></button>
+      <button type="button" aria-label="Next appointment" title="Next" data-step="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6L15 12L9 18"/></svg></button>
+      <button type="button" aria-label="Previous appointment" title="Previous" data-step="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6L9 12L15 18"/></svg></button>
+    </div>
+    <div class="lane-keys" aria-hidden="true"><span>Education</span><span>Positions</span><span>Visits</span></div>
+    <div class="years-scroll" tabindex="0" role="group" aria-label="Academic timeline">
+      <div class="years-track">
+        <div class="axis" aria-hidden="true"><span style="left:0.00000%">2013</span><span style="left:7.14286%">2014</span><span style="left:14.28571%">2015</span><span style="left:21.42857%">2016</span><span style="left:28.57143%">2017</span><span style="left:35.71429%">2018</span><span style="left:42.85714%">2019</span><span style="left:50.00000%">2020</span><span style="left:57.14286%">2021</span><span style="left:64.28571%">2022</span><span style="left:71.42857%">2023</span><span style="left:78.57143%">2024</span><span style="left:85.71429%">2025</span><span style="left:92.85714%">2026</span></div>
+        <button type="button" class="milestone lane-0 align-start" style="--when:4.76190%;--length:27.97619%" data-entry="undergraduate" aria-label="BSc · Northwest A&amp;F, Sep 2013 – Jul 2017" aria-pressed="false" aria-controls="career-readout"><span>BSc · Northwest A&amp;F</span></button><button type="button" class="milestone lane-0 align-start" style="--when:33.33333%;--length:20.23810%" data-entry="shanghai" aria-label="MSc · Shanghai Jiao Tong, Sep 2017 – Jun 2020" aria-pressed="false" aria-controls="career-readout"><span>MSc · Shanghai Jiao Tong</span></button><button type="button" class="milestone lane-1 align-start" style="--when:44.04762%;--length:8.92857%" data-entry="teaching" aria-label="Teaching, Mar 2019 – May 2020" aria-pressed="false" aria-controls="career-readout"><span>Teaching</span></button><button type="button" class="milestone lane-1 align-start" style="--when:53.57143%;--length:8.33333%" data-entry="assistant" aria-label="Research Assistant, Jul 2020 – Aug 2021" aria-pressed="false" aria-controls="career-readout"><span>Research Assistant</span></button><button type="button" class="milestone lane-0 align-start" style="--when:61.90476%;--length:29.16667%" data-entry="thesis" aria-label="PhD · Cambridge, Sep 2021 – Sep 2025" aria-pressed="false" aria-controls="career-readout"><span>PhD · Cambridge</span></button><button type="button" class="milestone lane-2 align-start" style="--when:71.42857%;--length:1.19048%" data-entry="helsinki" aria-label="Helsinki, Jan 2023 – Feb 2023" aria-pressed="false" aria-controls="career-readout"><span>Helsinki</span></button><button type="button" class="milestone lane-1 align-end" style="--when:91.07143%;--length:8.92857%" data-entry="collaborations" aria-label="Research Associate, Oct 2025 – present" aria-pressed="true" aria-controls="career-readout"><span>Research Associate</span></button><button type="button" class="milestone lane-2 align-end" style="--when:97.02381%;--length:1.19048%" data-entry="dtu" aria-label="DTU, Aug 2026 – Sep 2026" aria-pressed="false" aria-controls="career-readout"><span>DTU</span></button>
+      </div>
+    </div>
+  </div>
+  <ol class="career-readout" id="career-readout" aria-live="polite" aria-atomic="true"><li><strong>BSc in Biotechnology</strong> <span>Sep 2013 – Jul 2017</span><div>I studied drought tolerance in wheat and began working in bioinformatics, using R for data analysis and Basset for deep learning in Python.</div></li><li><strong>MSc in Biology</strong> <span>Sep 2017 – Jun 2020</span><div>With Guoyu Meng, Zhu Chen, Sai-Juan Chen and colleagues, I studied how <a href="publications.html#blood">fusion transcription factors disrupt B-cell development</a>.</div></li><li><strong>Teaching Assistant</strong> <span>Mar 2019 – May 2020</span><div>I taught on the Problem-Based Learning and Microorganism and Human Health courses at Shanghai Jiao Tong University.</div></li><li><strong>Research Assistant</strong> <span>Jul 2020 – Aug 2021</span><div>I stayed in Guoyu Meng&#39;s group at the Shanghai Institute of Hematology to study <a href="research.html#dux4">DNA recognition and RNA splicing in B-cell leukaemia</a>.</div></li><li><strong>PhD in Medical Science</strong> <span>Sep 2021 – Sep 2025</span><div>My thesis with Pau Creixell, <cite>Disentangling Pro- and Anti-oncogenic Signaling Programs Downstream of Twin Tyrosine Kinases</cite>, was shortlisted for the Institute&#39;s Best PhD Prize.</div></li><li><strong>Visiting Researcher</strong> <span>Jan 2023 – Feb 2023</span><div>Lengefeld lab, University of Helsinki</div></li><li><strong>Research Associate</strong> <span>Oct 2025 – present</span><div>I lead a <a href="research.html#engineering">protein engineering project</a> in the Creixell Lab at Cambridge to trace twin phosphotyrosine signals in blood cells.</div></li><li><strong>Visiting Researcher</strong> <span>Aug 2026 – Sep 2026</span><div>I worked with Erwin M. Schoof at the Technical University of Denmark on <a href="research.html#proteomics">low-input phosphoproteomics</a>.</div></li></ol>
+</section>
+<script>
+(() => {
+  const root = document.querySelector('.career')
+  const bars = [...root.querySelectorAll('.milestone')]
+  const labels = root.querySelectorAll('.career-readout li')
+  const scroll = root.querySelector('.years-scroll')
+  const track = root.querySelector('.years-track')
+  const controls = root.querySelectorAll('.career-tools button')
+  let current = bars.findIndex(b => b.getAttribute('aria-pressed') === 'true')
+  let zoom = 0
+  // Keep labels inside the visible part of each degree on a narrow screen.
+  const degrees = bars.filter(b => b.classList.contains('lane-0'))
+  function alignDegrees() {
+    const edge = scroll.getBoundingClientRect().left
+    for (const b of degrees) {
+      const caption = b.querySelector('span')
+      const rect = b.getBoundingClientRect()
+      const shift = Math.min(Math.max(0, edge + 3 - rect.left), rect.width - caption.offsetWidth)
+      caption.style.transform = 'translateX('+Math.max(0,shift)+'px)'
+    }
+  }
+  scroll.addEventListener('scroll', alignDegrees, {passive:true})
+  const reveal = () => {
+    alignDegrees()
+    const area = scroll.getBoundingClientRect()
+    const pos = bars[current].querySelector('span').getBoundingClientRect()
+    if (pos.left < area.left + 1 || pos.right > area.right - 1) {
+      scroll.scrollLeft += (pos.left + pos.right - area.left - area.right) / 2
+      alignDegrees()
+    }
+  }
+  function show(i) {
+    current = Math.min(bars.length - 1, Math.max(0,i))
+    bars.forEach((b,j) => {
+      b.setAttribute('aria-pressed',String(j === current))
+      labels[j].hidden = j !== current
+    })
+    root.querySelector('[data-step="-1"]').disabled = current === 0
+    root.querySelector('[data-step="1"]').disabled = current === bars.length - 1
+    root.querySelector('[data-zoom="-1"]').disabled = zoom === 0
+    root.querySelector('[data-zoom="1"]').disabled = zoom === 3
+    reveal()
+  }
+  bars.forEach((b,i) => {
+    b.onclick = () => show(i)
+    b.onkeydown = e => {
+      if (!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)) return
+      e.preventDefault()
+      show(e.key === 'Home' ? 0 : e.key === 'End' ? bars.length-1 : i+(e.key === 'ArrowLeft' ? -1 : 1))
+      bars[current].focus({preventScroll:true})
+    }
+  })
+  controls.forEach(b => b.onclick = () => {
+    if (b.dataset.step) return show(current + Number(b.dataset.step))
+    zoom += Number(b.dataset.zoom)
+    const factor = [1,1.45,2,3][zoom]
+    track.style.width = (100*factor)+'%'
+    track.style.minWidth = zoom ? (940*factor)+'px' : ''
+    show(current)
+  })
+  function loadHash() {
+    const key = location.hash.slice(1)
+    const index = bars.findIndex(b => b.dataset.entry === (key === 'cambridge' ? 'thesis' : key))
+    if (index !== -1) show(index)
+  }
+  window.addEventListener('hashchange',loadHash)
+  root.querySelector('.career-chart').hidden = false
+  root.classList.add('interactive')
+  show(current)
+  loadHash()
+  window.addEventListener('resize',reveal)
+  document.fonts.ready.then(reveal)
+})()
+</script>
+
 
 <h2>Positions and education</h2>
-<dl class="cv-list"><dt>2025–present</dt><dd>Research Associate, <span>Cancer Research UK Cambridge Institute, University of Cambridge</span></dd><dt>2021–2025</dt><dd>PhD in Medical Science, <span>University of Cambridge, Cancer Research UK Cambridge Institute (supervisor Pau Creixell)</span></dd><dt>2020–2021</dt><dd>Research Assistant, <span>Shanghai Jiao Tong University</span></dd><dt>2017–2020</dt><dd>MSc in Biology, <span>Shanghai Jiao Tong University, Shanghai Institute of Hematology (Guoyu Meng's group)</span></dd><dt>2013–2017</dt><dd>BSc in Biotechnology, <span>Northwest A&amp;F University</span></dd></dl>
+<dl class="cv-list"><dt>2021–2025</dt><dd>PhD in Medical Science, <span>University of Cambridge, Cancer Research UK Cambridge Institute (supervisor Pau Creixell)</span></dd><dt>2020–2021</dt><dd>Research Assistant, <span>Shanghai Jiao Tong University</span></dd><dt>2017–2020</dt><dd>MSc in Biology, <span>Shanghai Jiao Tong University, Shanghai Institute of Hematology (Guoyu Meng's group)</span></dd><dt>2013–2017</dt><dd>BSc in Biotechnology, <span>Northwest A&amp;F University</span></dd></dl>
 
 <h2 id="methods">Experimental and computational skills</h2>
 <div class="skills">

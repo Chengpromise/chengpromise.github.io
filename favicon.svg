@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#1f66b3"/><text x="32" y="42.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="29" letter-spacing="-0.5" fill="#fff">NC</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#002FA7" fill="currentColor" role="img" aria-labelledby="title">
+  <style>@media (prefers-color-scheme:dark){svg{color:#96c5ff}}</style>
+  <title id="title">Twin phosphotyrosines (pYpY)</title>
+  <path stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M5 18L18 32L31 18M33 18L46 32L59 18M18 32V40M46 32V40M7 42Q18 64 32 44Q46 64 57 42"/>
+  <circle cx="18" cy="8" r="6.5"/>
+  <circle cx="46" cy="8" r="6.5"/>
+</svg>
