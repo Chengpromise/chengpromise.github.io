@@ -7,7 +7,6 @@
 - [Google Scholar](https://scholar.google.com/citations?user=jOSiaAoAAAAJ)
 - [Biochemical assay development and quantitative validation of protein binding](https://chengpromise.github.io/research.html#biophysics)
 - [Education, positions and experimental skills](https://chengpromise.github.io/bio.html)
-- [Contact](https://chengpromise.github.io/contact.html)
 
 ## Research
 
@@ -15,7 +14,7 @@
 - [Kinase substrate recognition, BCR-ABL and chronic myeloid leukaemia](https://chengpromise.github.io/research.html#signalling)
 - [Evolution of tyrosine kinase activity](https://chengpromise.github.io/research.html#evolution)
 - [Reprogramming signalling and restoring differentiation](https://chengpromise.github.io/research.html#direction)
-- [Fusion transcription factors and B-cell development](https://chengpromise.github.io/bio.html#shanghai)
+- [Fusion transcription factors and B-cell development](https://chengpromise.github.io/research.html#dux4)
 
 ## Publications
 

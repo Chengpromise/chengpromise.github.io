@@ -131,11 +131,6 @@ strong,b{font-weight:700}
 .skills ul.bullets{margin-top:0}
 .skills ul.bullets li+li{margin-top:6px}
 
-/* contact */
-.contact dt{font-weight:500;margin-top:14px}
-.contact dd{margin-top:2px}
-address{font-style:normal}
-
 /* footer */
 .foot{border-top:1px solid var(--rule);padding:18px 0 26px;font-size:.88rem;color:var(--muted)}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
