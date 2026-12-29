@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research | Nuo Cheng</title>
-<meta name="description" content="How molecular recognition shapes blood cell fate. Studies of BCR-ABL, DUX4, protein engineering, quantitative tissue imaging and experimental evaluation of AI predictions.">
+<meta name="description" content="Engineering protein recognition to understand oncogenic signalling, differentiation arrest and blood cell fate in leukaemia. Research by Nuo Cheng at Cambridge and in Shanghai.">
 <link rel="canonical" href="https://chengpromise.github.io/research.html">
 <meta name="theme-color" content="#ffffff">
 <meta name="author" content="Nuo Cheng">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nuo Cheng">
 <meta property="og:title" content="Research | Nuo Cheng">
-<meta property="og:description" content="How molecular recognition shapes blood cell fate. Studies of BCR-ABL, DUX4, protein engineering, quantitative tissue imaging and experimental evaluation of AI predictions.">
+<meta property="og:description" content="Engineering protein recognition to understand oncogenic signalling, differentiation arrest and blood cell fate in leukaemia. Research by Nuo Cheng at Cambridge and in Shanghai.">
 <meta property="og:url" content="https://chengpromise.github.io/research.html">
 <meta property="og:image" content="https://chengpromise.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -43,8 +43,9 @@
 </header>
 <main id="main" class="wrap page">
 <div class="topic">
-  <p>I use mutations to separate different activities of the same protein. Following their effects in cells and tissues helps me identify which molecular interactions drive disease and which ones restrain it.</p>
-  <p><a href="#kinases">Leukaemia</a> &middot; <a href="#imaging">Imaging</a> &middot; <a href="#dux4">B-cell development</a> &middot; <a href="#engineering">Protein design and AI</a> &middot; <a href="#agap1">Breast cancer</a> &middot; <a href="#methods">Methods</a></p>
+  <h2>Engineering Protein Recognition to Decode and Reprogramme Oncogenic Signalling</h2>
+  <p>When a protein drives leukaemia, which of its many interactions actually sustain the disease? I use mutations to separate individual activities of the same protein. I then follow the consequences in primary blood progenitors, single cells and tissues.</p>
+  <p><a href="#kinases">Kinase specificity</a> &middot; <a href="#imaging">Imaging</a> &middot; <a href="#dux4">Differentiation arrest</a> &middot; <a href="#engineering">Protein design and AI</a> &middot; <a href="#direction">Future directions</a> &middot; <a href="#methods">Methods</a></p>
 
   <h2 id="kinases">Opposing effects of BCR-ABL signalling in leukaemia</h2>
   <p class="muted">University of Cambridge, PhD and postdoctoral research</p>
@@ -59,11 +60,11 @@
   <p>View the data in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12259089/#F2">single-cell trajectories (Fig. 2)</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12259089/#F7">spleen histology and Ki-67 quantification (Fig. 7)</a>.</p>
   <p style="margin-top:12px">Related work</p><ul class="refs"><li><a href="https://doi.org/10.1101/2025.06.10.658871">Structural identification of major molecular determinants for phosphotyrosine recognition in tyrosine kinases reveals tumour promoting and suppressive functions</a> <span class="muted">(bioRxiv 2025, under revision at Nat. Struct. Mol. Biol., first author)</span></li></ul>
 
-  <h2 id="dux4">DNA bridging, aberrant splicing and B-cell development</h2>
+  <h2 id="dux4">How a leukaemia fusion protein blocks B-cell differentiation</h2>
   <p class="muted">Shanghai Institute of Hematology, MSc and research assistant, 2017–2021</p>
-  <p>In a subtype of B-cell acute lymphoblastic leukaemia, the DUX4/IGH fusion drives production of an abnormal RNA transcript called <i>ERGalt</i>. When I began my MSc, we knew that DUX4 bound DNA at the <i>ERG</i> locus. How could binding there change the way the RNA was processed?</p>
-  <p>In our first study, I combined ChIP-seq data with a map of the contacts between DUX4 and DNA to work out which sequences DUX4 recognises. In the second, we found that two DUX4 molecules can bridge neighbouring DNA sites. I used small-angle X-ray scattering and analytical ultracentrifugation to examine this assembly in solution and biolayer interferometry to measure DNA binding.</p>
-  <p>Changing the linker between the two DNA-binding domains largely preserved binding to <i>ERG</i> DNA, yet sharply reduced <i>ERGalt</i> production. In primary mouse progenitor cultures, the fraction of cells expressing the B-cell marker CD19 rose from <strong>8.2%</strong> with the original fusion to <strong>40.6% and 42.0%</strong> with two different linker mutants. The cells had regained the ability to differentiate.</p>
+  <p>In B-cell acute lymphoblastic leukaemia, immature cells accumulate at a stage when they would normally develop into B cells. During my MSc, I studied a subtype in which the DUX4/IGH fusion protein binds DNA at the <i>ERG</i> locus and drives production of an abnormal transcript, <i>ERGalt</i>. What linked this change in RNA processing to the block in differentiation?</p>
+  <p>I combined ChIP-seq data with a map of the contacts between DUX4 and DNA to identify the sequences DUX4 recognises. We then found that two DUX4 molecules can bridge neighbouring DNA sites. I used small-angle X-ray scattering and analytical ultracentrifugation to examine this assembly in solution and biolayer interferometry to measure DNA binding.</p>
+  <p>Changing the linker between the two DNA-binding domains largely preserved binding to <i>ERG</i> DNA, yet sharply reduced <i>ERGalt</i> production. In primary mouse progenitor cultures, the fraction of cells expressing the B-cell marker CD19 rose from <strong>8.2%</strong> with the original fusion to <strong>40.6% and 42.0%</strong> with two different linker mutants. The result helped explain why a map of DUX4 binding sites alone could not predict the block in differentiation. The way DUX4 connected those sites also mattered.</p>
   <p>I analysed RNA-seq data from 135 patients to find other genes with similar splicing changes. We confirmed two additional abnormal transcripts in leukaemia cells, from <i>CLEC12A</i> and <i>C6orf89</i>. Both genes shared the arrangement of DNA sites we had seen in <i>ERG</i>. We also examined how expression of DUX4 target genes related to survival in 421 patients.</p>
   <p>Knocking down RAG1 or RAG2 also reduced the production of all three abnormal transcripts. These proteins normally help assemble antigen receptor genes. Our work suggests how a leukaemia fusion can recruit machinery used in normal B-cell development and interfere with that same developmental programme.</p>
   <p>See the experiments on <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8626599/#cac212234-fig-0002">DNA bridging in solution (Fig. 2)</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8626599/#cac212234-fig-0004">B-cell differentiation and RNA-seq (Fig. 4)</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8626599/#cac212234-fig-0005">proximity ligation imaging (Fig. 5)</a>.</p>
@@ -72,7 +73,7 @@
 
   <h2 id="engineering">Designing proteins to distinguish two neighbouring phosphates</h2>
   <p>Detecting phosphorylation at each of two sites in a population of proteins leaves an ambiguity. Are both phosphates on the same molecule? I engineer SH2 domains to recognise this doubly phosphorylated state and test whether they can distinguish it from either singly phosphorylated form.</p>
-  <p>I use mutational scans to identify positions that tolerate changes, then design combinatorial libraries and screen them by bacterial display and deep sequencing. With <strong>AlphaFold 3 and Boltz-2</strong>, I compare predicted protein-peptide binding poses, the contacts around each phosphate and model confidence at the interface. I use those predictions alongside enrichment data to select variants for experimental testing.</p>
+  <p>I use mutational scans to identify positions that tolerate changes, then design combinatorial libraries and screen them by bacterial display and deep sequencing. With <strong>AlphaFold 3 and Boltz-2</strong>, I compare predicted protein-peptide binding poses, the contacts around each phosphate and model confidence at the interface. I use the predictions alongside enrichment data to select variants for experimental testing.</p>
   <p>A variant can be enriched in a screen for reasons other than tight binding. I estimate changes in binding free energy with FoldX and fit models to selection data with MoCHI and ProBound.</p>
   <p>Can a model rule out variants unlikely to bind? Among those that bind, can it rank their affinities? I test these two questions separately against isothermal titration calorimetry (ITC) data and check whether the choice of variants for validation biases the result.</p>
   <p>In our work on combinatorial deep mutational scanning, I calibrated binding assays across different scales. This let us test when combining mutations produces an effect that measurements of the individual mutations would miss.</p>
@@ -88,6 +89,10 @@
   <p>In Shanghai, I found that an isolated domain of AGAP1 could hydrolyse several different nucleotides. Later, I combined structural analysis with ITC to identify an unexpected GDP-binding pocket. Our team tested its function by restoring either the original protein or a binding-site mutant to breast cancer cells lacking AGAP1.</p>
   <p>Disrupting GDP binding impaired the ability of AGAP1 to restrain proliferation and migration. The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13222923/#Fig4">cell images and migration assays (Fig. 4)</a> show how the same change affects the actin cytoskeleton. Related <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13222923/#Fig1">mouse studies (Fig. 1)</a> linked loss of AGAP1 to tumour growth and metastasis.</p>
   <p style="margin-top:12px">Related work</p><ul class="refs"><li><a href="https://doi.org/10.1107/S2053230X21003150">Crystal structure of the GTP-binding protein-like domain of AGAP1</a> <span class="muted">(Acta Cryst. F 2021, first author)</span></li><li><a href="https://doi.org/10.1007/s00018-026-06196-z">AGAP1 and noncanonical GDP binding regulate triple-negative breast cancer development</a> <span class="muted">(Cell. Mol. Life Sci. 2026, joint first author)</span></li></ul>
+
+  <h2 id="direction">Can we redirect a signal that sustains leukaemia?</h2>
+  <p>Two cells can make exactly the same protein but carry different combinations of phosphates on it. I want to find out whether an engineered protein can recognise a state that a leukaemia cell depends on, even when healthy blood progenitors express the same target.</p>
+  <p>My longer-term goal is to use that recognition to change which partners the target recruits. The key question is whether this could release the block in differentiation in leukaemic cells while allowing healthy progenitors to keep producing the full range of blood cells.</p>
 
   <h2 id="methods">Experimental and computational methods</h2>
   <h3>Blood development and cell biology</h3>
