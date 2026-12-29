@@ -27,7 +27,7 @@
 <link rel="icon" href="favicon.svg?v=py2" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=a7977ab7383b">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -68,7 +68,7 @@
       </div>
     </div>
   </div>
-  <ol class="career-readout" id="career-readout" aria-live="polite" aria-atomic="true"><li><strong>BSc in Biotechnology</strong> <span>Sep 2013 – Jul 2017</span><div>I studied drought tolerance in wheat and began working in bioinformatics, using R for data analysis and Basset for deep learning in Python.</div></li><li><strong>MSc in Biology</strong> <span>Sep 2017 – Jun 2020</span><div>With Guoyu Meng, Zhu Chen, Sai-Juan Chen and colleagues, I studied how <a href="publications.html#blood">fusion transcription factors disrupt B-cell development</a>.</div></li><li><strong>Teaching Assistant</strong> <span>Mar 2019 – May 2020</span><div>I taught on the Problem-Based Learning and Microorganism and Human Health courses at Shanghai Jiao Tong University.</div></li><li><strong>Research Assistant</strong> <span>Jul 2020 – Aug 2021</span><div>I stayed in Guoyu Meng&#39;s group at the Shanghai Institute of Hematology to study <a href="research.html#dux4">DNA recognition and RNA splicing in B-cell leukaemia</a>.</div></li><li><strong>PhD in Medical Science</strong> <span>Sep 2021 – Sep 2025</span><div>My thesis with Pau Creixell, <cite>Disentangling Pro- and Anti-oncogenic Signaling Programs Downstream of Twin Tyrosine Kinases</cite>, was shortlisted for the Institute&#39;s Best PhD Prize.</div></li><li><strong>Visiting Researcher</strong> <span>Jan 2023 – Feb 2023</span><div>Lengefeld lab, University of Helsinki</div></li><li><strong>Research Associate</strong> <span>Oct 2025 – present</span><div>I lead a <a href="research.html#engineering">protein engineering project</a> in the Creixell Lab at Cambridge to trace twin phosphotyrosine signals in blood cells.</div></li><li><strong>Visiting Researcher</strong> <span>Aug 2026 – Sep 2026</span><div>I worked with Erwin M. Schoof at the Technical University of Denmark on <a href="research.html#proteomics">low-input phosphoproteomics</a>.</div></li></ol>
+  <ol class="career-readout" id="career-readout" aria-live="polite" aria-atomic="true"><li><strong>BSc in Biotechnology</strong> <span>Sep 2013 – Jul 2017</span><div>I studied drought tolerance in wheat and began working in bioinformatics, using R for data analysis and Basset for deep learning in Python.</div></li><li><strong>MSc in Biology</strong> <span>Sep 2017 – Jun 2020</span><div>With Guoyu Meng, Zhu Chen, Sai-Juan Chen and colleagues, I studied how fusion transcription factors disrupt B-cell development.</div></li><li><strong>Teaching Assistant</strong> <span>Mar 2019 – May 2020</span><div>I taught on the Problem-Based Learning and Microorganism and Human Health courses at Shanghai Jiao Tong University.</div></li><li><strong>Research Assistant</strong> <span>Jul 2020 – Aug 2021</span><div>I stayed in Guoyu Meng&#39;s group at the Shanghai Institute of Hematology to study DNA recognition and RNA splicing in B-cell leukaemia.</div></li><li><strong>PhD in Medical Science</strong> <span>Sep 2021 – Sep 2025</span><div>My thesis with Pau Creixell, <cite>Disentangling Pro- and Anti-oncogenic Signaling Programs Downstream of Twin Tyrosine Kinases</cite>, was shortlisted for the Institute&#39;s Best PhD Prize.</div></li><li><strong>Visiting Researcher</strong> <span>Jan 2023 – Feb 2023</span><div>Lengefeld lab, University of Helsinki</div></li><li><strong>Research Associate</strong> <span>Oct 2025 – present</span><div>I lead a protein engineering project in the Creixell Lab at Cambridge to trace twin phosphotyrosine signals in blood cells.</div></li><li><strong>Visiting Researcher</strong> <span>Aug 2026 – Sep 2026</span><div>I worked with Erwin M. Schoof at the Technical University of Denmark on low-input phosphoproteomics.</div></li></ol>
 </section>
 <script>
 (() => {
@@ -77,6 +77,8 @@
   const labels = root.querySelectorAll('.career-readout li')
   const scroll = root.querySelector('.years-scroll')
   const track = root.querySelector('.years-track')
+  // Keep the plain biography visible if the interactive layout could not load.
+  if (getComputedStyle(track).position !== 'relative') return
   const controls = root.querySelectorAll('.career-tools button')
   let current = bars.findIndex(b => b.getAttribute('aria-pressed') === 'true')
   let zoom = 0

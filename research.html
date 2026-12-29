@@ -27,7 +27,7 @@
 <link rel="icon" href="favicon.svg?v=py2" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=a7977ab7383b">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -51,69 +51,54 @@
 <main id="main" class="wrap page">
 <div class="topic">
   <h1 style="text-wrap:balance">Engineering Protein Recognition to Decode and Reprogramme Oncogenic Signalling</h1>
-  <p>Proteins execute cellular functions through selective molecular interactions. Mutations and gene fusions can change a protein's activity, subcellular localisation and binding partners, altering the signals that govern cell fate. My research asks whether we can separate the interactions that sustain leukaemia from those required for normal haematopoiesis.</p>
-  <p>We first explored this question by studying fusion transcription factors in B-cell leukaemia. In our studies of <a href="publications.html#cac">DUX4/IGH</a> and <a href="publications.html#blood">MEF2D-HNRNPUL1</a>, we combined structural analyses of DNA recognition with ChIP-seq and RNA-seq to link changes in DNA binding and chromatin occupancy to the transcriptional programmes that govern B-cell development.</p>
-  <p>During my <a href="bio.html#thesis">PhD</a>, I uncovered how two adjacent tyrosines can form <strong>a compact regulatory code</strong>. The structural determinants that enable kinases to recognise a phosphate on a neighbouring tyrosine are widespread among human tyrosine kinases. The pair has four phosphorylation states, with a phosphate on neither tyrosine, either one or both. A phosphate on one site can influence which kinase modifies its neighbour, which proteins bind the resulting signal and how long it persists.</p>
-  <p>In chronic myeloid leukaemia, the fusion kinase BCR-ABL illustrates why these distinctions matter. Imatinib transformed treatment by inhibiting BCR-ABL, but it also inhibits wild-type ABL1 and other kinases, including KIT and the platelet-derived growth factor receptors (PDGFRs). Even selective inhibition of BCR-ABL would affect multiple downstream pathways. Our <a href="#kinases">work in mice</a> suggests that some of these pathways may restrain disease progression.</p>
-  <p>We <a href="#engineering">engineer proteins that distinguish these phosphorylation states</a> so we can trace the paired signal to individual substrates. By determining <a href="#signalling">how cells write, read and erase it</a>, we can ask which interactions block blood cell differentiation and which support it. We then aim to <a href="#direction">reprogramme signalling</a> by changing which proteins bind at a specific site, leaving other branches of the pathway intact.</p>
+  <p>A kinase's choice of substrates and a transcription factor's occupancy of genomic sites reflect both intrinsic binding specificity and access to potential targets. Mutations and gene fusions can remodel binding interfaces, alter catalytic activity or shift subcellular localisation, reshaping the signalling and transcriptional programmes that govern blood cell fate. We ask whether we can disrupt the interactions that sustain leukaemia while preserving normal haematopoiesis.</p>
 
-  <h2 id="engineering">1. Engineering protein recognition</h2>
-  <h3>What makes two adjacent phosphotyrosines a distinct signal?</h3>
-  <p id="readers">Detecting phosphorylation at two neighbouring sites in a cell population leaves open whether both modifications occur on the same protein molecule. With Roger Williams and colleagues, we identified a <a href="publications.html#reader">natural reader of twin phosphotyrosines (pYpY)</a> that distinguishes the doubly phosphorylated state from either singly phosphorylated form.</p>
-  <p>We used phosphopeptide pull-downs and tandem mass tag (TMT) labelling with LC-MS/MS to identify proteins that preferentially associate with the paired signal. We validated these interactions by Western blotting and used bacterial display of overlapping protein fragments to locate the recognition domain. X-ray crystallography of protein-peptide complexes and site-directed mutagenesis allowed us to test how this domain accommodates both phosphates.</p>
+  <p id="dux4">We first explored this question in B-cell leukaemia. Combining structural analysis of <a href="publications.html#cac">DUX4/IGH</a> and <a href="publications.html#blood">MEF2D-HNRNPUL1</a> with ChIP-seq and RNA-seq, we linked DNA recognition by fusion transcription factors to changes in chromatin occupancy and transcription during B-cell development. Altering how DUX4/IGH bridged DNA sites changed RNA splicing and restored B-cell differentiation while largely preserving DNA binding.</p>
 
-  <h3>How can we increase affinity while preserving selectivity?</h3>
-  <p id="epistasis">We exploit <a href="publications.html#molcell"><strong>epistasis</strong></a> to design SH2 superbinders for pYpY. Because the effect of one amino acid substitution depends on the others present, we use deep mutational scanning of large combinatorial libraries to identify combinations that increase affinity beyond what their individual effects predict.</p>
-  <p>Peptide display maps the sequences a reader recognises, while protein domain display reveals how changes in the reader alter that preference. We use MoCHI and ProBound to model sequence preferences from high-throughput screening data. We compare these predictions with protein-peptide complexes modelled by AlphaFold 3 and Boltz-2 to prioritise variants for experimental validation.</p>
-  <figure class="study-figure study-library">
-    <a href="img/research/library.png" data-caption="Adapted from our study of twin phosphotyrosine readers, Fig. 4B. Manuscript in preparation." aria-label="Enlarge image. Five steps from combinatorial library design to biochemical validation of SH2 variants">
-      <img src="img/research/library.png" width="2060" height="864" alt="Five steps from combinatorial library design to biochemical validation of SH2 variants" loading="lazy">
-    </a>
-    <figcaption>We combine library screening, sequencing and structural predictions to prioritise SH2 variants for biochemical validation.</figcaption>
-  </figure>
-  <p id="biophysics">A variant can become enriched in a screen because it binds more tightly or because more protein reaches the cell surface. To distinguish these effects, we developed a screening cascade for SH2 variants that combines biochemical assays with quantitative biophysics. We measure binding alongside surface expression by flow cytometry and compare enrichment from pull-down sequencing with the affinity of purified variants.</p>
-  <p>We measure equilibrium dissociation constants (<i>K</i><sub>D</sub>) by <a href="bio.html#binding-measurements">isothermal titration calorimetry</a> (ITC). Using ELISA and dot blots, we then compare binding to the same peptide in all four phosphorylation states. This tests whether a gain in affinity preserves selectivity for pYpY over both singly phosphorylated forms.</p>
-  <p id="proteomics">With Erwin M. Schoof at the Technical University of Denmark, we are exploring how these readers can enrich pYpY-containing peptides for low-input phosphoproteomics. Our aim is to establish how widespread this signal is, which proteins carry it and how its distribution changes during blood cell differentiation.</p>
+  <h2 id="signalling">1. Decoding oncogenic signalling</h2>
+  <p>During my PhD, I asked how kinases distinguish different forms of the same substrate. I discovered that the four phosphorylation states of two adjacent tyrosines can form <strong>a compact regulatory code</strong>. A phosphate on one site can influence which kinase modifies its neighbour, which proteins bind and how long the signal persists.</p>
 
-  <h2 id="signalling">2. Decoding oncogenic signalling</h2>
-  <p>Each kinase that writes a phosphate mark can change how other proteins recognise the same substrate. We ask which enzymes generate twin phosphotyrosines, which readers bind the pair and how phosphatases limit the lifetime of the signal.</p>
   <h3>How does one phosphorylation event influence the next?</h3>
-  <p id="writers">High-throughput screens with positional scanning peptide libraries revealed that ABL and SRC recognise a priming phosphate on opposite sides of the tyrosine they modify. ABL favours a phosphate on the preceding tyrosine, whereas SRC favours one on the following tyrosine. The <a href="publications.html#nsmb">kinase domain acts as both a reader and a writer</a>, so the order of phosphorylation can influence which kinase completes the paired signal.</p>
-  <p>Structural modelling and X-ray crystallography identified the structural determinants of phosphate recognition. By engineering these determinants in ABL, we selectively reduced phosphorylation of primed substrates while preserving activity towards canonical substrates in radiometric kinase assays. This allowed us to test the consequences of changing substrate choice while retaining catalytic activity.</p>
+  <p id="writers">High-throughput screens with positional scanning peptide libraries revealed that ABL favours a phosphate on the preceding tyrosine, whereas SRC favours one on the following tyrosine. The <a href="publications.html#nsmb">kinase domain</a> thus acts as both reader and writer. Structural features that support this recognition are widespread among human tyrosine kinases.</p>
+  <p>Guided by crystallography and structural modelling, we altered the phosphate-binding residues in ABL. This selectively reduced phosphorylation of primed substrates while preserving activity towards canonical substrates.</p>
 
-  <h3>From substrate choice to cell fate</h3>
-  <p id="imaging">With Alexis R. Barr, we investigated how adjacent tyrosines in the cell-cycle regulator p27 influence the decision to divide. Live-cell imaging of fluorescently tagged endogenous p27 and a cell-cycle reporter allowed us to follow individual cells after mitosis. We used co-immunoprecipitation to assess p27 binding to cyclin-dependent kinases and cycloheximide chase assays with immunoblotting to measure protein turnover. Together, these studies linked both tyrosines to the decision between cell-cycle re-entry and quiescence.</p>
+  <h3>From substrate selection to cell fate</h3>
+  <p id="imaging">With Alexis R. Barr, we used live-cell imaging to show that both adjacent tyrosines in p27 influence whether a cell re-enters the cell cycle or remains quiescent after mitosis.</p>
   <figure class="study-figure study-pair">
     <a href="img/research/double.png" data-caption="Conceptual model of pro- and anti-oncogenic signalling." aria-label="Enlarge image. Two phosphorylated proteins illustrating signals that promote or restrain leukaemia">
       <img src="img/research/double.png" width="592" height="334" alt="Two phosphorylated proteins illustrating signals that promote or restrain leukaemia" loading="lazy">
     </a>
-    <figcaption>Signals downstream of the same kinase can have opposing effects on leukaemia progression.</figcaption>
+    <figcaption>BCR-ABL can both promote and restrain leukaemia.</figcaption>
   </figure>
-  <p id="kinases">With Michael Yaffe, Michael Hemann, Brian Huntly and colleagues, we asked how the same recognition mechanism influences chronic myeloid leukaemia. In primary blood progenitors, we combined multicolour flow cytometry, cytokine-dependence assays, colony formation and serial replating to assess differentiation and self-renewal. Bulk RNA-seq and gene set enrichment analysis linked these cellular phenotypes to transcriptional programmes.</p>
-  <p>In a mouse bone marrow transplantation model, we related disease progression to changes in tissue architecture and cell proliferation using histopathology and quantitative immunohistochemistry. Selectively disrupting recognition of a pre-existing phosphate by BCR-ABL <strong>accelerated disease progression</strong>. This finding suggests that the same kinase can transmit signals that drive leukaemia and others that restrain it, depending on which substrates it recognises.</p>
+  <p id="kinases">With Michael Yaffe, Michael Hemann, Brian Huntly and colleagues, we traced the effects of substrate selection by BCR-ABL from primary blood progenitors to a mouse model of chronic myeloid leukaemia. Impairing recognition of a priming phosphate <strong>accelerated disease progression</strong>, suggesting that some BCR-ABL signals restrain the disease.</p>
 
-  <h3 class="clear">The evolution of kinase function</h3>
-  <p id="evolution">A related question is how kinases first acquired the ability to phosphorylate an individual tyrosine. With Luis Bermudez-Guzman, Brian Metzger and Pau Creixell, we use phylogenetic inference and ancestral sequence reconstruction to <a href="publications.html#tk">investigate the origins of tyrosine kinase activity</a>. We compare autophosphorylation with activity towards other substrates using immunoblotting, luminescence-based and radiometric kinase assays, and peptide display. Structure prediction and molecular dynamics simulations help us interpret differences between ancestral kinases.</p>
+  <h2 id="engineering" class="clear">2. Engineering protein recognition</h2>
+  <p id="readers">Tracing these opposing signals requires knowing whether both sites are phosphorylated on the same molecule. With Roger Williams and colleagues, we identified a <a href="publications.html#reader">natural reader</a> of twin phosphotyrosines (pYpY) that distinguishes the pair from either singly phosphorylated state.</p>
+  <p id="epistasis">We exploit <a href="publications.html#molcell">epistasis</a> to design SH2 superbinders. Using deep mutational scanning of combinatorial libraries, we look for substitutions that together increase affinity beyond what their individual effects predict.</p>
+  <figure class="study-figure study-library">
+    <a href="img/research/library.png" data-caption="Adapted from our study of twin phosphotyrosine readers, Fig. 4B. Manuscript in preparation." aria-label="Enlarge image. Five steps from combinatorial library design to biochemical validation of SH2 variants">
+      <img src="img/research/library.png" width="2060" height="864" alt="Five steps from combinatorial library design to biochemical validation of SH2 variants" loading="lazy">
+    </a>
+    <figcaption>SH2 library design and screening.</figcaption>
+  </figure>
+  <p id="biophysics">After high-throughput screening, we use AlphaFold 3 and Boltz-2 to prioritise individual variants for quantitative measurements of affinity and selectivity.</p>
+  <p id="proteomics">With Erwin M. Schoof, we are developing low-input phosphoproteomics to identify which proteins carry pYpY as blood cells differentiate.</p>
 
   <h2 id="direction">3. Reprogramming oncogenic signalling</h2>
-  <p>Two properties of a phosphorylation signal offer potential points of intervention. A binding protein can change how long the signal persists by shielding a phosphate from a phosphatase. It can also change which downstream proteins gain access to the site. We are exploring whether either mechanism can redirect a specific branch of BCR-ABL signalling while leaving other branches intact.</p>
-  <h3>Can recognition change the lifetime of a signal?</h3>
-  <p id="erasers">Phosphatases act as erasers of phosphorylation signals. In our <a href="publications.html#jacs"><i>JACS</i> study</a> with Jordi Solà, Ignacio Alfonso and colleagues at IQAC-CSIC in Barcelona, we asked whether binding to pYpY could limit phosphatase access. Surface plasmon resonance and solution NMR characterised binding of a synthetic molecular cage to phosphopeptides, while molecular dynamics simulations helped explain its selectivity.</p>
-  <p>After measuring peptide dephosphorylation by chromatography, we tested whether the cage could also protect the paired site within a folded kinase. Phosphatase assays and quantitative Western blotting showed that the cage protected the JAK2 activation loop from dephosphorylation in vitro.</p>
-
-  <h3>Separating pathogenic interactions from normal function</h3>
-  <p id="dux4">My earlier research on transcription factors in Shanghai provided an example of how changing a specific interaction can restore differentiation. We used biolayer interferometry to measure DNA binding by <a href="publications.html#cac">DUX4/IGH</a>, and combined crystallography, small-angle X-ray scattering and analytical ultracentrifugation to examine how it brings DNA sites together.</p>
-  <p>To investigate how DNA bridging contributes to abnormal RNA splicing, we examined the association of DUX4/IGH with RAG proteins using proximity ligation assays (PLA), co-immunoprecipitation and mammalian two-hybrid assays. RNA analysis and differentiation assays in primary blood progenitors showed that changing how DUX4/IGH bridged DNA sites altered splicing and allowed B-cell differentiation to resume while largely preserving DNA binding.</p>
-  <h3>Can we redirect a single branch of BCR-ABL signalling?</h3>
+  <p>Imatinib inhibits BCR-ABL, wild-type ABL1 and other kinases, including KIT and PDGFRs. Even a drug selective for BCR-ABL would affect multiple pathways downstream. Could we instead change the fate of a single phosphorylation signal?</p>
+  <p id="erasers">In our <a href="publications.html#jacs"><i>JACS</i> study</a> with Jordi Solà, Ignacio Alfonso and colleagues at IQAC-CSIC, we showed that a synthetic molecular cage protected the JAK2 activation loop from dephosphorylation in vitro. This demonstrates how a binder can limit access by phosphatases, the enzymes that erase the signal.</p>
   <figure class="study-figure study-network">
     <a href="img/research/bcr-abl.png" data-caption="BCR-ABL signalling pathways. Nuo Cheng, PhD thesis, Chapter 4." aria-label="Enlarge image. BCR-ABL and signalling pathways that regulate cell proliferation and survival">
       <img src="img/research/bcr-abl.png" width="2050" height="1112" alt="BCR-ABL and signalling pathways that regulate cell proliferation and survival" loading="lazy">
     </a>
-    <figcaption>BCR-ABL engages several pathways that regulate cell proliferation and survival. Which interactions could we change selectively?</figcaption>
+    <figcaption>BCR-ABL signalling pathways that regulate proliferation and survival.</figcaption>
   </figure>
-  <p>In BCR-ABL signalling, we want to identify the individual interactions that prevent blood progenitors from differentiating. An engineered reader that occupies a particular phosphorylation site could displace a partner that sustains the differentiation block. The key test will be whether altering that interaction restores differentiation in leukaemic progenitors while preserving normal haematopoiesis.</p>
+  <p>Our goal is to restore differentiation in leukaemic progenitors by displacing a specific binding partner with an engineered reader, while leaving other branches of BCR-ABL signalling intact.</p>
 
-  <p class="muted" id="methods">See also <a href="bio.html#timeline" id="agap1">research experience</a>, <a href="bio.html#methods">experimental and computational skills</a> and <a href="publications.html">papers</a>.</p>
+  <h2>The evolution of kinase function</h2>
+  <p id="evolution">With Luis Bermudez-Guzman, Brian Metzger and Pau Creixell, we reconstruct <a href="publications.html#tk">ancestral kinases</a> to ask how changes in the catalytic domain first enabled phosphorylation of an individual tyrosine.</p>
+
+  <span id="methods"></span><span id="agap1"></span>
 </div>
 
 <dialog class="figure-viewer" aria-labelledby="figure-caption">
