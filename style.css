@@ -171,6 +171,9 @@ address{font-style:normal}
   .news{padding-left:28px}
 }
 @media (max-width:375px){
+  .bar{column-gap:10px}
+  .icons{gap:clamp(8px,calc(10vw - 24px),14px)}
+  .name{font-size:min(1.9rem,8.75vw)}
   .tabs{justify-content:space-between;column-gap:6px}
   .tabs a,.tabs a:hover{font-size:clamp(13px,3.9vw,14px)}
 }
