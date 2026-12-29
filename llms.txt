@@ -13,7 +13,7 @@
 - [Engineering SH2 domains to distinguish twin phosphotyrosines (pYpY)](https://chengpromise.github.io/research.html#engineering)
 - [Kinase substrate recognition, BCR-ABL and chronic myeloid leukaemia](https://chengpromise.github.io/research.html#signalling)
 - [Evolution of tyrosine kinase activity](https://chengpromise.github.io/research.html#evolution)
-- [Reprogramming signalling and restoring differentiation](https://chengpromise.github.io/research.html#direction)
+- [Redirecting oncogenic signalling and restoring differentiation](https://chengpromise.github.io/research.html#direction)
 - [Fusion transcription factors and B-cell development](https://chengpromise.github.io/research.html#dux4)
 
 ## Publications
