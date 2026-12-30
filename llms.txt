@@ -5,12 +5,12 @@
 - [Academic profile](https://chengpromise.github.io/)
 - [ORCID](https://orcid.org/0000-0002-2614-8682)
 - [Google Scholar](https://scholar.google.com/citations?user=jOSiaAoAAAAJ)
-- [Screening SH2 variants and measuring affinity and selectivity](https://chengpromise.github.io/research.html#biophysics)
+- [Screening variants of a natural domain for affinity and selectivity](https://chengpromise.github.io/research.html#biophysics)
 - [Education, positions and experimental skills](https://chengpromise.github.io/bio.html)
 
 ## Research
 
-- [Engineering SH2 domains to distinguish twin phosphotyrosines (pYpY)](https://chengpromise.github.io/research.html#engineering)
+- [Engineering a natural domain to recognise twin phosphotyrosines (pYpY)](https://chengpromise.github.io/research.html#engineering)
 - [Kinase substrate recognition, BCR-ABL and chronic myeloid leukaemia](https://chengpromise.github.io/research.html#signalling)
 - [Evolution of tyrosine kinase activity](https://chengpromise.github.io/research.html#evolution)
 - [Selective intervention in BCR-ABL signalling and its implications for differentiation](https://chengpromise.github.io/research.html#direction)
