@@ -44,14 +44,13 @@ strong,b{font-weight:700}
 .tabs a{display:block;padding:10px 15px;font-size:15px;line-height:1.4;border:1px solid transparent;border-radius:4px 4px 0 0}
 .tabs a:hover{background:#eee;border-color:#eee #eee var(--rule);text-decoration:none}
 .tabs a[aria-current="page"]{color:#555;background:#fff;border-color:var(--rule) var(--rule) #fff;cursor:default}
-.icons{display:flex;gap:14px;align-items:center;margin-left:auto;padding-bottom:12px}
-.icons a{display:inline-flex;color:var(--text)}
+.icons{display:flex;gap:8px;align-items:center;margin-left:auto;padding-bottom:9px}
+.icons a{display:inline-flex;align-items:center;justify-content:center;color:var(--text);min-width:32px;min-height:32px}
 .icons a:hover{color:var(--link)}
-.icons .collaborate{gap:7px;font-size:.91rem;white-space:nowrap}
+.icons .collaborate{gap:7px;margin-right:6px;font-size:.91rem;white-space:nowrap}
 .collaborate span{color:var(--link)}
-.collaborate .short-label{display:none}
 .icons svg{width:26px;height:26px}
-.icons a[title="LinkedIn"] svg{width:23px;height:23px}
+.icons a[title="LinkedIn"] svg,.icons a[title="ResearchGate"] svg{width:23px;height:23px}
 
 /* ---------- page body ---------- */
 .page{padding-top:26px;padding-bottom:56px}
@@ -150,7 +149,7 @@ strong,b{font-weight:700}
 /* ---------- small screens ---------- */
 @media (max-width:990px){
   .bar{gap:8px 18px}
-  .icons{order:2;padding-bottom:4px}
+  .icons{order:2;padding-bottom:3px}
   .name{padding-bottom:4px}
   .tabs{order:3;width:100%}
 }
@@ -174,18 +173,18 @@ strong,b{font-weight:700}
 }
 @media (max-width:540px){
   .bar{position:relative}
-  .bar .tabs{width:calc(100% - 88px)}
-  .collaborate .full-label{display:none}
-  .collaborate .short-label{display:block;position:absolute;bottom:8px;right:var(--pad);line-height:1.4;padding:5px 0;font-size:14px}
-  .collaborate:focus-visible .short-label{outline:2px solid var(--link);outline-offset:2px}
+  .bar .tabs{width:calc(100% - 114px)}
+  .icons .collaborate{position:absolute;bottom:7px;right:var(--pad);margin:0;font-size:14px;line-height:1.4;gap:5px}
+  .collaborate svg{width:20px;height:20px}
 }
 @media (max-width:375px){
   .bar{column-gap:10px}
-  .icons{gap:clamp(8px,calc(10vw - 24px),14px)}
+  .bar .tabs{width:calc(100% - 88px)}
+  .icons{gap:clamp(2px,calc(10vw - 30px),8px)}
   .name{font-size:min(1.9rem,8.75vw)}
-  .tabs{justify-content:space-between;column-gap:6px}
-  .collaborate .short-label{font-size:clamp(13px,3.9vw,14px)}
-  .tabs a,.tabs a:hover{font-size:clamp(13px,3.9vw,14px)}
+  .tabs{column-gap:clamp(7px,calc(10vw - 25px),13px)}
+  .collaborate svg{display:none}
+  .icons .collaborate,.tabs a,.tabs a:hover{font-size:clamp(13px,3.9vw,14px)}
 }
 @media print{
   .tabs,.icons,.skip{display:none}
