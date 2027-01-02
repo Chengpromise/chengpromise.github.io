@@ -89,12 +89,26 @@
 </main>
 <footer class="foot">
   <div class="wrap home-footer">
-    <span>&copy; 2026 Nuo Cheng &middot; Last updated December 2026</span>
+    <span style="display:flex;flex-wrap:wrap;gap:2px 16px"><span>&copy; 2027 Nuo Cheng &middot; <a href="privacy.html">Privacy</a></span><span class="nowrap">Last updated December 2026</span></span>
     <div class="institutions">
       <a href="https://www.cam.ac.uk/"><img src="img/university-of-cambridge.png" width="684" height="143" loading="lazy" alt="University of Cambridge"></a>
       <a href="https://www.cruk.cam.ac.uk/"><img src="img/cruk-cambridge-institute.jpg" width="498" height="110" loading="lazy" alt="Cancer Research UK Cambridge Institute"></a>
     </div>
   </div>
 </footer>
+<script type="module">
+if (location.origin === "https://chengpromise.github.io" &&
+    !navigator.globalPrivacyControl && navigator.doNotTrack !== "1" && window.doNotTrack !== "1") {
+  let allowed = false;
+  try { allowed = localStorage.getItem("nuo.excludePageViews") !== "1"; } catch { /* Skip if blocked. */ }
+  if (allowed) {
+    const beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.dataset.cfBeacon = JSON.stringify({token: "22dec653c1734439b5d62ed4ad11779b", spa: false});
+    document.body.appendChild(beacon);
+  }
+}
+</script>
 </body>
 </html>

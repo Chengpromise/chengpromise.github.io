@@ -138,9 +138,23 @@
 </main>
 <footer class="foot">
   <div class="wrap">
-    <span>&copy; 2026 Nuo Cheng &middot; Cancer Research UK Cambridge Institute, University of Cambridge</span>
-    <span>Last updated December 2026</span>
+    <span>&copy; 2027 Nuo Cheng &middot; Cancer Research UK Cambridge Institute, University of Cambridge</span>
+    <span>Last updated December 2026 &middot; <a href="privacy.html">Privacy</a></span>
   </div>
 </footer>
+<script type="module">
+if (location.origin === "https://chengpromise.github.io" &&
+    !navigator.globalPrivacyControl && navigator.doNotTrack !== "1" && window.doNotTrack !== "1") {
+  let allowed = false;
+  try { allowed = localStorage.getItem("nuo.excludePageViews") !== "1"; } catch { /* Skip if blocked. */ }
+  if (allowed) {
+    const beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.dataset.cfBeacon = JSON.stringify({token: "22dec653c1734439b5d62ed4ad11779b", spa: false});
+    document.body.appendChild(beacon);
+  }
+}
+</script>
 </body>
 </html>
